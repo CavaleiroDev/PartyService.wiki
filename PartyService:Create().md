@@ -1,5 +1,3 @@
-# PartyService:Create()
-
 creates a new party which can then be used to teleport players to another place.
 ## Info
 `PartyService:Create(Owner, PlaceId, Name, MaxPlayers)`

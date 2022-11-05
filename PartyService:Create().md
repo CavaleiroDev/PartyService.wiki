@@ -22,6 +22,4 @@ end)
 ## Returns
 | Value  | What it does |
 | ------------- | ------------- |
-| PartyTable | a table that contains all the information of a party |
-
-*PartyTable: a table that contains all the information of a party, such as players, name, owner, etc. you will need this value to do various things like start a party
+| [PartyTable](https://github.com/CavaleiroDev/PartyService/wiki/PartyTable) | a table that contains all the information of a party |

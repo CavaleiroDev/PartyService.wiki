@@ -14,6 +14,6 @@ the structure of a PartyTable:
 | PlaceId  | number  |
 | Data  | nil  |
 | MaxPlayers  | number  |
-| :SetAsync  | Function  |
-| :GetAsync  | Function  |
+| :SetAsync  | Function()  |
+| :GetAsync  | Function()  |
 | InviteCode  | Content Cell  |

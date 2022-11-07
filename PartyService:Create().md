@@ -2,9 +2,9 @@ creates a new party which can then be used to teleport players to another place.
 ## Info
 `PartyService:Create(Owner, PlaceId, Name, MaxPlayers)`
 
-| Parameter  | Value | Optional | What it does | Default |
+| Parameter  | Value | Required | What is | Default |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Owner  | Instance (Player)  | **True**  | the player that created the party.  |
+| Owner  | Instance (Player)  | **True**  | the player that created the party  |
 | PlaceId  | Number  | **True**  | the place id the game will teleport players  |
 | Name  | String  | **False**  | the party name  | {OwnerName}`s Party  |
 | M | Number  | **False**  | the max amoun of players that can join the party  | 50  |
